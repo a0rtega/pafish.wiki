@@ -32,7 +32,7 @@ If you are using a **Debian** based distribution (**Ubuntu**, **Mint**, ...), yo
 
 `sudo apt-get install make mingw-w64`
 
-If you are running a Red Hat like distribution (**Fedora**, **CentOS**, ...):
+If you are running a **Red Hat** like distribution (**Fedora**, **CentOS**, ...):
 
 `sudo yum install make mingw32-gcc mingw64-gcc`
 
