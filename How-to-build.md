@@ -1,16 +1,14 @@
 ## Introduction
 
-To build pafish you will basically need to install [mingw-w64](http://mingw-w64.org/) and make. Here you can follow instructions to install it in your platform.
-
-You can also visit [the official website](http://mingw-w64.org/doku.php/download) for documentation.
+Pafish is built using [mingw-w64](http://mingw-w64.org/) and make, follow the instructions to install these tools in your platform. Visit [the official mingw-w64 website](http://mingw-w64.org/doku.php/download) for additional documentation.
 
 ## Compiling on Windows
 
 For compiling on Windows, [Cygwin](https://www.cygwin.com/) is recommended. It will setup an Unix-like environment with a package manager to install only selected software.
 
-During the installation you will need to select packages `make`, `mingw64-i686-gcc-core` and `mingw64-x86_64-gcc-core`.
+During the installation, select the packages `make`, `mingw64-i686-gcc-core` and `mingw64-x86_64-gcc-core`.
 
-Then you just need to run Cygwin Terminal, change to the project directory and compile:
+Then run Cygwin Terminal, move to the project directory and compile it use the following commands:
 
 ```
 Alberto@Alberto-PC /cygdrive/f/pafish
@@ -28,19 +26,19 @@ pafish.exe
 
 ## Compiling on GNU/Linux
 
-If you are using a **Debian** based distribution (**Ubuntu**, **Mint**, ...), you can install the required packages executing:
+To compile on a **Debian** based distribution (**Ubuntu**, **Mint**, ...), install the required packages executing:
 
 `sudo apt-get install make mingw-w64`
 
-If you are running a **Red Hat** like distribution (**Fedora**, **CentOS**, ...):
+To compile on a **Red Hat** like distribution (**Fedora**, **CentOS**, ...):
 
 `sudo yum install make mingw32-gcc mingw64-gcc`
 
-If you are running **Arch Linux**:
+To compile on **Arch Linux**:
 
 `pacman -S make mingw-w64-gcc`
 
-Then you can compile:
+Then compile using the following commands:
 
 ```
 $ cd pafish/
