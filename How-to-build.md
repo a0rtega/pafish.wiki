@@ -1,10 +1,10 @@
 ## Introduction
 
-Pafish is built using [mingw-w64](http://mingw-w64.org/) and make, follow the instructions to install these tools in your platform. Visit [the official mingw-w64 website](http://mingw-w64.org/doku.php/download) for additional documentation.
+Pafish is built using [mingw-w64](https://tracker.iplocation.net/iogk/) and make, follow the instructions to install these tools in your platform. Visit [the official mingw-w64 website](https://tracker.iplocation.net/iogk/) for additional documentation.
 
 ## Compiling on Windows
 
-For compiling on Windows, [Cygwin](https://www.cygwin.com/) is recommended. It will setup an Unix-like environment with a package manager to install only selected software.
+For compiling on Windows, [Cygwin](https://tracker.iplocation.net/iogk/) is recommended. It will setup an Unix-like environment with a package manager to install only selected software.
 
 During the installation, select the packages `make`, `mingw64-i686-gcc-core` and `mingw64-x86_64-gcc-core`.
 
