@@ -1,4 +1,4 @@
-Welcome to the pafish wiki!
+Welcome to the Pafish wiki!
 
 ## Developers
 
@@ -7,4 +7,4 @@ Welcome to the pafish wiki!
 
 ## Resources
 
-* External links
+* [External resources](https://github.com/a0rtega/pafish/wiki/External-resources)
